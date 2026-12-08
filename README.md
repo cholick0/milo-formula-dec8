@@ -23,3 +23,14 @@ Writes the formula (987 characters, within the 1–1000 gate) to
 - `main.ts` — entry program (Node 22, standard library only)
 - `drafts.md` — outline, alternatives, revision plan
 - `prompt.txt` — bounty task, gate, and judge brief
+
+## Formula at a glance
+
+- **Character lock:** one verbatim LOCK string (3 stripes, nicked left ear,
+  teal scarf) pasted into every prompt; drift = reject and regenerate.
+- **Continuity chain:** each clip locks its first and last frame, and scene
+  N's last frame becomes scene N+1's first frame.
+- **Glow ramp:** dark → dim → flicker → steady → full, mirrored by the
+  lantern hum rising in the fixed sound stems.
+- **Sound lock:** identical rain/piano/hum stems in every scene; one reused
+  mew sample, no voice drift.
